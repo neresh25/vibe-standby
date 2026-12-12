@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Every request is HTTPS (Open-Meteo weather, LRCLIB lyrics). Plain HTTP is refused, and only the phone's built-in
+     certificate authorities are trusted, not ones a user or a profile installed. No pinning: the hosts are public APIs
+     that may change certificates at any time. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Personal build only (DECISIONS D1): Ride Home's fare reader and the Galaxy Buds tiles. The Play build's manifest has
+     none of this: no accessibility service, no Bluetooth permission, no ride-app queries. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Galaxy Buds battery: talks to the already-paired buds. No scanning. Asked when the Buds tile is tapped. -->
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+
+    <!-- Smart start (SmartStart.kt): a small helper waits for the charger cable, then a notification opens Vibe full
+         screen if the phone is idle (only a banner while it is in use). The helper starts again after a restart. -->
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <queries>
+        <!-- Ride Home opens these apps and reads their fares. -->
+        <package android:name="com.ubercab" />
+        <package android:name="com.pickme.passenger" />
+    </queries>
+
+    <application>
+        <!-- Waits for the charger cable (personal build only; holds one receiver, no other work). -->
+        <service
+            android:name=".edition.ChargeWatchService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Waits for the charger to be connected so the standby display can open." />
+        </service>
+        <!-- Starts the charger helper again after a restart or an update (both are protected system broadcasts). -->
+        <receiver
+            android:name=".edition.SmartStartBootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Ride Reader: reads Uber and PickMe fares for the Ride Home screen. Switched on by hand in
+             Settings > Accessibility. Only looks at the two ride apps (see res/xml/ride_reader.xml). -->
+        <service
+            android:name=".data.rides.RideReaderService"
+            android:exported="false"
+            android:label="Vibe Ride Reader"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/ride_reader" />
+        </service>
+    </application>
+</manifest>

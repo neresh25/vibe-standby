@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome_title">Welcome to Vibe</string>
+    <string name="onboarding_welcome_body">A calm clock and glanceable display for when your phone rests on a charger. Swipe left or right to change the face, tap it for your widgets and apps, and hold it to customise.</string>
+    <string name="onboarding_charge_title">Start while charging</string>
+    <string name="onboarding_charge_body">Choose Vibe as the screen saver and set it to start while charging. It then appears by itself when the phone sleeps on a charger, never while you are using the phone.</string>
+    <string name="onboarding_done_title">You are set</string>
+    <string name="onboarding_done_body">Vibe asks for access to your calendar or music only when you tap something that needs it. Everything else is in Settings, the gear in the dock.</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_start">Start</string>
+    <string name="onboarding_step">Step %1$d of %2$d</string>
+</resources>

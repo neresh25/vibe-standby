@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vibe launcher icon, background layer: the app's deep blue (the Timer's blue) falling into a darker teal-navy, with one soft pool of light behind the house. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="14"
+                android:startY="8"
+                android:endX="94"
+                android:endY="104"
+                android:type="linear">
+                <item android:color="#FF3E5FC8" android:offset="0.0" />
+                <item android:color="#FF24408F" android:offset="0.5" />
+                <item android:color="#FF0C2A52" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- A soft glow behind the house. -->
+    <path android:pathData="M54,52m-46,0a46,46 0 1,1 92,0a46,46 0 1,1 -92,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="54"
+                android:centerY="50"
+                android:gradientRadius="46"
+                android:type="radial">
+                <item android:color="#33FFFFFF" android:offset="0.0" />
+                <item android:color="#00FFFFFF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vibe launcher icon for Android 13+ themed icons: the same house in one colour, which the system tints. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group android:translateY="2">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M34,49 A20,20 0 0 1 74,49 Z
+                M42.5,41 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0 Z
+                M59.5,41 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0 Z
+                M34,52.5 H74 V69 Q74,76 67,76 H41 Q34,76 34,69 Z
+                M49,76 V66 A5,5 0 0 1 59,66 V76 Z" />
+        <path
+            android:pathData="M43.5,32.5 L40,27.5 M64.5,32.5 L68,27.5"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="2.4"
+            android:strokeLineCap="round" />
+    </group>
+</vector>

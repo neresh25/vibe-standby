@@ -1,0 +1,50 @@
+Perf build (R8, not debuggable), Samsung S23 Ultra, 2026-11-21 14:49, 120 Hz panel, real data (sample off), nothing played or booked
+ AC powered: false  USB powered: true  level: 68  temperature: 389 
+== A Clock face (Embossed, second hand, right half on), idle 10 s
+Total frames rendered: 1219|Janky frames: 2 (0.16%)|50th percentile: 12ms|90th percentile: 14ms|95th percentile: 14ms|99th percentile: 17ms|
+== H Face picker open and close x3 (from the Clock face)
+Total frames rendered: 1154|Janky frames: 18 (1.56%)|50th percentile: 12ms|90th percentile: 19ms|95th percentile: 19ms|99th percentile: 53ms|
+== E Swipe Clock to Home and back x3 (6 swipes)
+Total frames rendered: 1034|Janky frames: 24 (2.32%)|50th percentile: 12ms|90th percentile: 13ms|95th percentile: 15ms|99th percentile: 42ms|
+== C Home face (Buds, Noise, Now Playing), idle 10 s
+Total frames rendered: 0|Janky frames: 0 (0.00%)|50th percentile: 4950ms|90th percentile: 4950ms|95th percentile: 4950ms|99th percentile: 4950ms|
+== D Home screen (widgets and dock), idle 10 s
+Total frames rendered: 0|Janky frames: 0 (0.00%)|50th percentile: 4950ms|90th percentile: 4950ms|95th percentile: 4950ms|99th percentile: 4950ms|
+== F Open and close each app once (Calendar, Weather, Timer, Now Playing, Ride Home)
+Total frames rendered: 767|Janky frames: 122 (15.91%)|50th percentile: 20ms|90th percentile: 44ms|95th percentile: 57ms|99th percentile: 97ms|
+== G Face to home screen and back x4
+Total frames rendered: 2395|Janky frames: 87 (3.63%)|50th percentile: 15ms|90th percentile: 18ms|95th percentile: 29ms|99th percentile: 48ms|
+-- CPU of the app (dumpsys cpuinfo) right after, face idle:
+== F2 Calendar: open and sit still 6 s
+Total frames rendered: 21|Janky frames: 12 (57.14%)|50th percentile: 32ms|90th percentile: 73ms|99th percentile: 101ms|
+== F2 Weather: open and sit still 6 s
+Total frames rendered: 715|Janky frames: 17 (2.38%)|50th percentile: 15ms|90th percentile: 17ms|99th percentile: 48ms|
+== F2 Timer: open and sit still 6 s
+Total frames rendered: 30|Janky frames: 12 (40.00%)|50th percentile: 31ms|90th percentile: 69ms|99th percentile: 81ms|
+== F2 Now Playing: open and sit still 6 s
+Total frames rendered: 34|Janky frames: 9 (26.47%)|50th percentile: 23ms|90th percentile: 57ms|99th percentile: 69ms|
+== F2 Ride Home: open and sit still 6 s
+Total frames rendered: 38|Janky frames: 11 (28.95%)|50th percentile: 26ms|90th percentile: 57ms|99th percentile: 105ms|
+CPU Weather screen (steady, %CPU col 9):
+16379 u0_a443 10 -10 9.1G 217M 104M S 82.8 1.9 1:13.50 com.diy.homeview
+CPU Home screen idle:
+16379 u0_a443 10 -10 9.0G 220M 104M S 0.1 1.9 1:19.05 com.diy.homeview
+CPU Home face idle:
+16379 u0_a443 10 -10 9.1G 204M 103M S 2.0 1.8 1:21.86 com.diy.homeview
+CPU Clock face idle (second hand sweeping):
+16379 u0_a443 10 -10 9.1G 199M 102M S 72.6 1.8 1:24.38 com.diy.homeview
+
+### After the frame caps (clock 30 updates/s, weather sky 24/s), same build type
+== A2 Clock face idle 10 s
+Total frames rendered: 305|Janky frames: 295 (96.72%)|50th percentile: 11ms|90th percentile: 11ms|99th percentile: 13ms|
+CPU % (one core = 100):
+1.4
+== W2 Weather screen, sitting still 6 s
+Total frames rendered: 148|Janky frames: 148 (100.00%)|50th percentile: 26ms|90th percentile: 27ms|99th percentile: 28ms|
+CPU %:
+1.7
+== S Standby (night clock), idle 10 s
+Total frames rendered: 0|Janky frames: 0 (0.00%)|
+CPU %:
+1.7
+(woke by touch)

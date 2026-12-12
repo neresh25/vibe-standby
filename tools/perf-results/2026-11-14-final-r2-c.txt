@@ -1,0 +1,8 @@
+label=final-r2 date=2026-11-14 device=Pixel Tablet screen=2560x1600
+Scenario : c
+Frames   : 701
+Janky    : 51 (7.28%)
+P50_ms   : 28
+P90_ms   : 34
+P95_ms   : 38
+P99_ms   : 53

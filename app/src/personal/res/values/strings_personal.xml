@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ride_reader_description">Reads the fares on the Uber and PickMe screens so Vibe can compare them side by side on the Ride Home screen. It only runs when you tap Refresh there, only looks at those two apps, and never books a ride.</string>
+    <string name="smart_start_channel">Open when charging</string>
+    <string name="smart_start_title">Vibe is ready</string>
+    <string name="smart_start_text">Tap to open your standby display.</string>
+    <string name="smart_start_setting">Open Vibe when charging starts</string>
+    <string name="smart_start_setting_hint">Opens full screen when the phone is locked or idle. While you are using the phone (a game, a video) it only shows a small banner.</string>
+    <string name="smart_start_fullscreen_hint">Android needs your permission for Vibe to open full screen by itself. Without it you only get the banner.</string>
+    <string name="smart_start_fullscreen_open">Allow full screen</string>
+    <string name="smart_start_asleep_hint">The phone is putting Vibe to sleep in the background, so it may not open when you charge. In Vibe\'s app settings, open Battery and choose Unrestricted (on Samsung, also take Vibe out of Sleeping and Deep sleeping apps).</string>
+    <string name="smart_start_asleep_open">Open app settings</string>
+    <string name="smart_start_watch_channel">Waiting for the charger</string>
+    <string name="smart_start_watch_title">Vibe opens when you charge</string>
+    <string name="smart_start_watch_text">Waiting for the charger. You can hide this notification in its settings.</string>
+</resources>

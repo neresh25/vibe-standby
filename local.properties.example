@@ -1,0 +1,4 @@
+# Copy the line below into local.properties (Android Studio creates that file and adds sdk.dir).
+# local.properties is git-ignored.
+# Ride Home: where "home" is, as "latitude,longitude" (long-press your house in Google Maps to copy it). The example is Colombo city centre.
+home.location=6.9271,79.8612

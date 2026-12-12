@@ -1,0 +1,8 @@
+label=final-lite date=2026-11-14 device=Pixel Tablet screen=2560x1600
+Scenario : c
+Frames   : 628
+Janky    : 30 (4.78%)
+P50_ms   : 20
+P90_ms   : 29
+P95_ms   : 30
+P99_ms   : 34

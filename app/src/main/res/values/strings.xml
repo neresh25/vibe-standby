@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_eyebrow">Vibe</string>
+
+    <string name="settings_section_look">Look</string>
+    <string name="settings_background">Background</string>
+    <string name="settings_background_ambient">Ambient</string>
+    <string name="settings_background_photo">Photo</string>
+    <string name="settings_background_black">Black</string>
+    <string name="settings_background_ambient_hint">Soft colours from your clock, the best backdrop for the glass.</string>
+    <string name="settings_background_photo_hint">Your own picture, dimmed and blurred behind the glass.</string>
+    <string name="settings_background_photo_pick">Choose photo</string>
+    <string name="settings_background_black_hint">Pure black. Uses the least battery on OLED screens.</string>
+    <string name="settings_fahrenheit">Weather in °F</string>
+
+    <string name="settings_section_night">Night and screen care</string>
+    <string name="settings_night_auto">Red night look in a dark room</string>
+    <string name="settings_night_auto_hint">Uses the light sensor, or 10 PM to 6 AM without one.</string>
+    <string name="settings_dim_clock">Dim clock after no touch</string>
+    <string name="settings_dim_clock_hint">A large, dim clock on black after a while. Touch to wake.</string>
+    <string name="settings_pixel_shift">Move the picture slightly every minute</string>
+    <string name="settings_over_lock">Show over the lock screen while charging</string>
+    <string name="settings_over_lock_hint">Works like a standby display without unlocking. While locked, event names and Ride Home stay hidden, and apps ask for your unlock first.</string>
+    <string name="settings_pixel_shift_hint">Protects OLED screens from burn-in. Moves a few pixels, too little to notice.</string>
+
+    <string name="settings_section_timer">Timers</string>
+    <string name="settings_timer_alert">When a timer ends</string>
+    <string name="settings_timer_sound">Sound</string>
+    <string name="settings_timer_vibrate">Vibrate</string>
+    <string name="settings_timer_both">Both</string>
+
+    <string name="settings_section_start">Start while charging</string>
+    <string name="settings_start_on">Vibe is the screen saver. It starts by itself when the phone sleeps on a charger.</string>
+    <string name="settings_start_off">Not set. Choose Vibe as the screen saver and set it to start while charging.</string>
+    <string name="settings_start_open">Open screen saver settings</string>
+    <string name="settings_start_oem_hint">Some phones (for example Samsung with Always On Display) never start a screen saver. Then open Vibe yourself, or use your phone\'s routines to open it.</string>
+
+    <string name="settings_section_music">Music</string>
+    <string name="settings_music_on">Notification access is on. Vibe shows what is playing in any music app.</string>
+    <string name="settings_music_off">Notification access is off. Turn it on to show what is playing. Vibe only reads the music player, never your notifications.</string>
+    <string name="settings_music_open">Open notification access</string>
+
+    <string name="settings_section_about">About</string>
+    <string name="settings_version">Version %1$s</string>
+
+    <!-- Dock -->
+    <string name="app_settings">Settings</string>
+    <!-- Permissions: explained before Android asks -->
+    <string name="permission_calendar_title">Show your next event</string>
+    <string name="permission_calendar_body">Vibe reads the calendars already on this phone to show what is next. It only reads them, and nothing leaves the phone.</string>
+    <string name="permission_bluetooth_title">Show the battery of your earbuds</string>
+    <string name="permission_location_title">Weather where you are</string>
+    <string name="permission_location_body">Vibe uses your approximate location (about 1 km, never GPS) to show the weather for where you are, at home, at work or away. It checks only while Vibe is on screen. The weather service gets the rounded location, and Android looks up the town name. Without it, Vibe shows the weather for Colombo.</string>
+    <string name="weather_use_location">Use my location</string>
+    <string name="weather_my_location">My location</string>
+    <string name="permission_exact_title">Ring right on time</string>
+    <string name="permission_exact_body">While the phone sleeps off the charger, Android may ring a timer a little late. Allow alarms and reminders for Vibe and it rings on the second. Continue opens that switch.</string>
+    <string name="permission_bluetooth_body">Vibe talks to earbuds you have already paired to show their battery. It does not search for or pair new devices.</string>
+    <string name="permission_open_app">Open Vibe itself to allow this; the screen saver cannot ask.</string>
+    <string name="permission_continue">Continue</string>
+    <string name="permission_not_now">Not now</string>
+</resources>

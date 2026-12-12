@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Now Playing -->
+    <string name="np_nothing_playing">Nothing playing</string>
+    <string name="np_nothing_playing_body">Start a song in any music app and it shows up here.</string>
+    <string name="np_ambient_view">Ambient view</string>
+    <string name="np_ambient_exit">Back to the player</string>
+    <string name="np_lyrics">Lyrics</string>
+    <string name="np_hide_lyrics">Hide lyrics</string>
+    <string name="np_previous">Previous</string>
+    <string name="np_next">Next</string>
+    <string name="np_play">Play</string>
+    <string name="np_pause">Pause</string>
+    <string name="np_queue">Queue</string>
+    <string name="np_output_device">Output device</string>
+    <string name="np_volume">Volume</string>
+    <string name="np_clock_show">Show the clock</string>
+    <string name="np_clock_hide">Hide the clock</string>
+    <string name="np_menu_open">More controls</string>
+    <string name="np_menu_close">Fold the controls away</string>
+    <plurals name="np_skip_forward">
+        <item quantity="one">Skip forward %1$d second</item>
+        <item quantity="other">Skip forward %1$d seconds</item>
+    </plurals>
+    <plurals name="np_skip_back">
+        <item quantity="one">Skip back %1$d second</item>
+        <item quantity="other">Skip back %1$d seconds</item>
+    </plurals>
+    <string name="np_speed_1x">1×</string>
+    <string name="np_speed_unavailable">Playback speed 1×, not available</string>
+    <string name="np_lock">Lock, stay on this screen</string>
+    <string name="np_unlock">Unlock, let the screen return to the clock</string>
+    <string name="np_up_next">Up next</string>
+    <string name="np_play_on">Play on</string>
+    <string name="np_nothing_queued">Nothing queued</string>
+    <string name="np_no_devices">No other speakers found.</string>
+    <string name="np_loading_lyrics">Loading lyrics…</string>
+    <string name="np_lyrics_unavailable">Lyrics not available</string>
+
+    <!-- Weather -->
+    <string name="weather_forecast">Forecast</string>
+    <string name="weather_today">Today</string>
+    <string name="weather_tomorrow">Tomorrow</string>
+    <string name="weather_now">Now</string>
+    <string name="weather_in_hours">In %1$dh</string>
+    <string name="weather_rain">Rain</string>
+    <string name="weather_sunset">Sunset</string>
+    <string name="weather_wind">Wind</string>
+    <string name="weather_humidity">Humidity</string>
+    <string name="weather_air_quality">Air quality</string>
+    <string name="weather_wind_speed">%1$d km/h</string>
+    <string name="weather_high_low">H:%1$d° L:%2$d°</string>
+    <string name="weather_no_hourly">No hourly forecast for this day yet.</string>
+    <string name="weather_condition_sunny">Sunny</string>
+    <string name="weather_condition_partly_cloudy">Partly Cloudy</string>
+    <string name="weather_condition_cloudy">Cloudy</string>
+    <string name="weather_condition_rain">Rain</string>
+    <string name="weather_summary_rain_now">Rain likely now (%1$d%%).</string>
+    <string name="weather_summary_rain_from">Rain likely from %1$s (%2$d%%).</string>
+    <string name="weather_summary_showers">A chance of showers (%1$d%%).</string>
+    <string name="weather_summary_dry">%1$s, dry.</string>
+    <string name="weather_summary_temps">%1$s High %2$d°, low %3$d°.</string>
+    <string name="weather_summary_temps_wind">%1$s High %2$d°, low %3$d°, wind up to %4$d km/h.</string>
+</resources>

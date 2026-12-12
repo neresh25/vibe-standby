@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Face picker and Clock editor -->
+    <string name="faces_title">Faces</string>
+    <string name="faces_choose_face">Choose a face</string>
+    <string name="faces_done">Done</string>
+    <string name="faces_customise">Customise</string>
+    <string name="faces_use_this_face">Use this face</string>
+    <string name="faces_auto">Auto</string>
+
+    <!-- Faces -->
+    <string name="faces_face_clock">Clock</string>
+    <string name="faces_face_home">Home</string>
+    <string name="faces_home_amber">Amber</string>
+    <string name="faces_home_teal">Teal</string>
+    <string name="faces_home_purple">Purple</string>
+    <string name="faces_home_silver">Silver</string>
+    <string name="faces_home_graphite">Graphite</string>
+
+    <!-- Clock styles -->
+    <string name="faces_style_big_numerals">Big numerals</string>
+    <string name="faces_style_embossed">Embossed</string>
+    <string name="faces_style_minimal">Minimal</string>
+    <string name="faces_style_digital">Digital</string>
+    <string name="faces_style_stacked">Stacked</string>
+    <string name="faces_style_shape">Shape</string>
+    <string name="faces_style_outline">Outline</string>
+
+    <!-- Clock colour chips (read by a screen reader) -->
+    <string name="faces_swatch_green">Green</string>
+    <string name="faces_swatch_coral">Coral</string>
+    <string name="faces_swatch_blue">Blue</string>
+    <string name="faces_swatch_pink">Pink</string>
+    <string name="faces_swatch_sky">Sky</string>
+    <string name="faces_swatch_sand">Sand</string>
+    <string name="faces_swatch_graphite">Graphite</string>
+    <string name="faces_swatch_black">Black</string>
+    <string name="faces_swatch_white">White</string>
+
+    <!-- Clock editor section headings (shown in capitals) -->
+    <string name="faces_caption_style">STYLE</string>
+    <string name="faces_caption_background">BACKGROUND</string>
+    <string name="faces_caption_numbers">NUMBERS</string>
+    <string name="faces_caption_background_colour">BACKGROUND COLOUR</string>
+    <string name="faces_caption_right_half">RIGHT HALF OF THE CLOCK FACE</string>
+    <string name="faces_caption_weight">WEIGHT</string>
+    <string name="faces_caption_shape">SHAPE</string>
+
+    <!-- Clock editor options -->
+    <string name="faces_widgets_off">Off</string>
+    <string name="faces_widgets_calendar">Calendar</string>
+    <string name="faces_widgets_weather_calendar">Weather + Calendar</string>
+    <string name="faces_weight_light">Light</string>
+    <string name="faces_weight_bold">Bold</string>
+    <string name="faces_weight_black">Black</string>
+    <string name="faces_shape_circle">Circle</string>
+    <string name="faces_shape_rounded">Rounded</string>
+    <string name="faces_shape_flower">Flower</string>
+    <string name="faces_background_black">Black</string>
+    <string name="faces_background_colour">Colour</string>
+
+    <!-- Cards beside the clock -->
+    <string name="faces_up_next">UP NEXT</string>
+    <string name="faces_nothing_scheduled">Nothing scheduled</string>
+    <string name="faces_allow_calendar">Tap to allow Calendar</string>
+    <string name="faces_all_day">All day</string>
+    <!-- %1$s is the event time ("9:30 AM") or "All day". -->
+    <string name="faces_tomorrow_at">Tomorrow · %1$s</string>
+    <!-- Today's high and low temperatures; the two spaces between them are kept on purpose. -->
+    <string name="faces_weather_high_low">"H:%1$s°  L:%2$s°"</string>
+</resources>

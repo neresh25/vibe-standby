@@ -1,0 +1,8 @@
+label=step63b date=2026-11-14 device=Pixel Tablet screen=2560x1600
+Scenario : c
+Frames   : 1196
+Janky    : 10 (0.84%)
+P50_ms   : 19
+P90_ms   : 27
+P95_ms   : 28
+P99_ms   : 32

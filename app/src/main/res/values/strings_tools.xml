@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Calendar, Timer and Ride Home. -->
+<resources>
+    <!-- Calendar -->
+    <string name="cal_previous_month">Previous month</string>
+    <string name="cal_next_month">Next month</string>
+    <string name="cal_today">Today</string>
+    <!-- %1$s is the weekday ("Monday"). -->
+    <string name="cal_relative_today">Today · %1$s</string>
+    <string name="cal_relative_tomorrow">Tomorrow · %1$s</string>
+    <string name="cal_relative_yesterday">Yesterday · %1$s</string>
+    <!-- %1$s is the weekday, %2$d the year: a day in another year. -->
+    <string name="cal_weekday_year">%1$s · %2$d</string>
+    <string name="cal_nothing_scheduled">Nothing scheduled</string>
+    <plurals name="cal_events">
+        <item quantity="one">%d event</item>
+        <item quantity="other">%d events</item>
+    </plurals>
+    <!-- %1$s is the event count ("3 events"), %2$d how many were cancelled. -->
+    <plurals name="cal_with_cancelled">
+        <item quantity="one">%1$s · %2$d cancelled</item>
+        <item quantity="other">%1$s · %2$d cancelled</item>
+    </plurals>
+    <string name="cal_empty_day">Nothing scheduled. Enjoy the free day.</string>
+    <string name="cal_allow_access">Tap to allow Calendar access for Vibe.</string>
+    <string name="cal_cancelled">Cancelled</string>
+    <string name="cal_all_day">All day</string>
+    <!-- %1$s is a time ("9:30 AM"): an event with no end time. -->
+    <string name="cal_starts_at">Starts %1$s</string>
+    <plurals name="cal_duration_minutes">
+        <item quantity="one">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="cal_duration_hours">
+        <item quantity="one">%d hr</item>
+        <item quantity="other">%d hr</item>
+    </plurals>
+    <!-- %1$s is the hours ("1 hr"), %2$s the minutes ("30 min"). -->
+    <string name="cal_duration_hours_minutes">%1$s %2$s</string>
+    <string name="cal_tomorrow">Tomorrow</string>
+    <string name="cal_next_day">Next day</string>
+
+    <!-- Timer -->
+    <string name="timer_times_up">Time\'s up</string>
+    <!-- The finished timer in the thin pill beside the camera hole: one short word. -->
+    <string name="timer_pill_up">UP</string>
+    <string name="timer_cancel">Cancel timer</string>
+    <string name="timer_start">Start timer</string>
+    <string name="timer_pause">Pause</string>
+    <string name="timer_resume">Resume</string>
+    <string name="timer_stop">Stop timer</string>
+    <string name="timer_dismiss">Dismiss timer</string>
+    <string name="timer_alert_sound">Sound</string>
+    <string name="timer_alert_vibrate">Vibrate</string>
+    <string name="timer_alert_both">Both</string>
+    <string name="timer_wheel">Timer wheel</string>
+    <string name="timer_wheel_running">Timer wheel, running</string>
+    <string name="timer_wheel_minutes_up">Minutes up</string>
+    <string name="timer_wheel_minutes_down">Minutes down</string>
+    <string name="timer_wheel_seconds_up">Seconds up</string>
+    <string name="timer_wheel_seconds_down">Seconds down</string>
+
+    <!-- Ride Home -->
+    <string name="rides_eyebrow">From here to home</string>
+    <string name="rides_title">Ride Home</string>
+    <string name="rides_reader_off_title">Turn on Ride Reader</string>
+    <string name="rides_reader_off_path">Settings › Accessibility › Vibe Ride Reader</string>
+    <!-- After a column title: a provider's problem ("Uber · Not signed in"). Quoted to keep the leading space. -->
+    <string name="rides_status_suffix">" · %1$s"</string>
+    <string name="rides_kind_tuk">Three-wheeler</string>
+    <string name="rides_kind_car">Economy car</string>
+    <string name="rides_kind_bike">Motorbike</string>
+    <!-- Shown in place of a fare that is missing. -->
+    <string name="rides_missing">—</string>
+    <!-- %1$d is minutes until the driver arrives. -->
+    <string name="rides_eta">%1$d min away</string>
+    <string name="rides_not_checked">Not checked yet</string>
+    <string name="rides_not_offered">Not offered for this trip</string>
+    <!-- %1$s is an amount with digit grouping ("1,250"). -->
+    <string name="rides_saving">LKR %1$s less</string>
+    <string name="rides_price">LKR %1$s</string>
+    <string name="rides_price_range">LKR %1$s–%2$s</string>
+    <string name="rides_refresh">Refresh prices</string>
+    <string name="rides_refresh_busy">Checking prices</string>
+    <string name="rides_status_checking">Checking Uber and PickMe…</string>
+    <string name="rides_status_never">Not checked yet. Tap refresh.</string>
+    <string name="rides_status_just_now">Checked just now</string>
+    <plurals name="rides_status_minutes_ago">
+        <item quantity="one">Checked %d min ago</item>
+        <item quantity="other">Checked %d min ago</item>
+    </plurals>
+    <!-- %1$s is a clock time ("4:05 PM"). -->
+    <string name="rides_status_checked_at">Checked at %1$s</string>
+    <string name="timer_alert_channel">Timer alerts</string>
+    <string name="timer_alert_title">Time is up</string>
+    <string name="timer_alert_text">Your timer has finished. Tap to open Vibe.</string>
+    <string name="settings_timer_exact">Ring exactly on time</string>
+    <string name="settings_timer_exact_hint">Android needs your permission for exact alarms. Without it a timer can ring a little late while the phone is idle off the charger.</string>
+    <string name="settings_timer_exact_open">Allow exact alarms</string>
+</resources>

@@ -1,0 +1,27 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+app/build/
+*.apk
+*.aab
+.kotlin/
+# Signing keys never go in git
+*.jks
+*.keystore
+keystore.properties
+# Promo and video renders: large, generated, rebuildable
+node_modules/
+promo/out/
+promo/audio/
+video/out/
+*.mp4
+*.mov
+*.wav
+tools/__pycache__/
+_dl_rubik/

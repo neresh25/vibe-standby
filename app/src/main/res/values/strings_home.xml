@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Home Modular face tiles and the home screen. -->
+
+    <!-- Shared -->
+    <string name="home_now_playing">Now Playing</string>
+    <string name="home_nothing_playing">Nothing playing</string>
+    <string name="home_not_connected">Not connected</string>
+    <string name="home_play">Play</string>
+    <string name="home_pause">Pause</string>
+    <string name="home_previous">Previous</string>
+    <string name="home_next">Next</string>
+    <!-- A percentage, e.g. "42%". -->
+    <string name="home_percent">%1$d%%</string>
+
+    <!-- Device tile (Home Modular) -->
+    <string name="home_tap_again_to_unlock">Tap again to unlock</string>
+
+    <!-- Now Playing tile -->
+    <string name="home_spotify">Play music in any app</string>
+    <string name="home_change_now_playing_look">Change Now Playing look</string>
+
+    <!-- Volume and output tiles -->
+    <string name="home_volume">Volume</string>
+    <string name="home_volume_fixed">Volume is fixed on this device</string>
+    <string name="home_play_on">Play on</string>
+    <string name="home_no_device">No device</string>
+    <string name="home_tap_to_change">Tap to change</string>
+    <string name="home_looking">Looking...</string>
+    <string name="home_open_spotify_on_device">No other speakers found</string>
+
+    <!-- Noise control tile -->
+    <string name="home_noise_control">Noise control</string>
+    <string name="home_noise_off">Off</string>
+    <string name="home_noise_ambient">Ambient sound</string>
+    <string name="home_noise_adaptive">Adaptive</string>
+    <string name="home_noise_cancelling">Noise cancelling</string>
+
+    <!-- Buds tile -->
+    <string name="home_galaxy_buds">Galaxy Buds</string>
+    <string name="home_buds_left">Left</string>
+    <string name="home_buds_right">Right</string>
+    <string name="home_buds_earbuds">Earbuds</string>
+    <string name="home_buds_case">Case</string>
+
+    <!-- Home screen dock -->
+    <string name="home_app_calendar">Calendar</string>
+    <string name="home_app_weather">Weather</string>
+    <string name="home_app_timer">Timer</string>
+    <string name="home_app_ride_home">Ride Home</string>
+    <string name="home_app_settings">Settings</string>
+
+    <!-- Home screen widgets -->
+    <!-- Today's high and low, e.g. "H:31° L:24°". -->
+    <string name="home_weather_high_low">H:%1$d° L:%2$d°</string>
+    <string name="home_tap_to_open">Tap to open</string>
+    <string name="home_not_checked_yet">Not checked yet</string>
+    <!-- The cheapest fare, e.g. "LKR 1,250" (the number is already formatted). -->
+    <string name="home_fare_lkr">LKR %1$s</string>
+    <!-- Vehicle and app, e.g. "Tuk · PickMe". -->
+    <string name="home_ride_detail">%1$s · %2$s</string>
+    <string name="home_up_next">Up Next</string>
+    <string name="home_nothing_scheduled">Nothing scheduled</string>
+    <string name="home_tap_to_allow_calendar">Tap to allow Calendar</string>
+    <string name="home_all_day">All day</string>
+    <!-- Private mode: an event title is hidden while the phone is locked. -->
+    <string name="private_event">Event</string>
+    <!-- An event tomorrow, e.g. "Tomorrow · 9:30 AM". -->
+    <string name="home_tomorrow_at">Tomorrow · %1$s</string>
+    <string name="home_buds_allow">Tap to allow Bluetooth</string>
+</resources>

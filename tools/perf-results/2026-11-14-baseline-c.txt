@@ -1,0 +1,8 @@
+label=baseline date=2026-11-14 device=Pixel Tablet screen=2560x1600
+Scenario : c
+Frames   : 1168
+Janky    : 8 (0.68%)
+P50_ms   : 31
+P90_ms   : 34
+P95_ms   : 34
+P99_ms   : 36
